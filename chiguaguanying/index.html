@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吃瓜观影站最新作品_吃瓜观影站新片榜单_吃瓜观影站热门解析</title>
+<meta name="description" content="吃瓜观影站最新作品发布：汇集最新上线的吃瓜观影站作品、热门新片榜单与深度剧情解析，每周更新观影笔记、网友热议与口碑点评，帮您快速找到值得看的吃瓜观影站新作。">
+<meta name="keywords" content="吃瓜观影站最新作品,吃瓜观影站,吃瓜观影站新片,吃瓜观影站热门解析">
+<meta name="author" content="吃瓜观影站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="吃瓜观影站最新作品_吃瓜观影站新片榜单_吃瓜观影站热门解析">
+<meta property="og:description" content="吃瓜观影站最新作品发布：新片榜单、观影笔记与热门解析，每周更新。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="./">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "#website",
+      "name": "吃瓜观影站",
+      "url": "./",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "./?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "吃瓜观影站",
+      "description": "吃瓜观影站是一个专注新片推荐与剧情解析的观影内容品牌，持续发布最新作品榜单与观影笔记。",
+      "url": "./"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f5bd8;
+  --brand-dark:#1d3fa3;
+  --accent:#ff5a7a;
+  --accent-soft:#ffe7ec;
+  --ink:#16202e;
+  --ink-2:#41536b;
+  --line:#dfe6f0;
+  --bg:#f4f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(25,42,80,.08);
+  --shadow-lg:0 14px 40px rgba(25,42,80,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px;}
+.wrap{width:min(1160px,92%);margin:0 auto;}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);}
+p{margin:0 0 1em;}
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap;}
+.brand{display:flex;flex-direction:column;line-height:1.2;margin-right:auto;}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.04em;color:var(--brand-dark);}
+.logo span{color:var(--accent);}
+.brand small{font-size:.72rem;color:var(--ink-2);letter-spacing:.18em;}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--accent-soft);}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;
+}
+.nav a:hover,.nav a:focus{background:#eaf0ff;color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+/* hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%, rgba(255,90,122,.20), transparent 70%),
+    linear-gradient(135deg,#1c3596 0%,#2f5bd8 52%,#5b86f0 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.4rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:60%;
+  background:radial-gradient(600px 200px at 50% 0,rgba(255,255,255,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.01em;margin-bottom:.5rem;}
+.hero .kicker{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  color:#fff;font-size:.78rem;padding:.25rem .7rem;border-radius:999px;letter-spacing:.1em;margin-bottom:1rem;
+}
+.hero p{color:#e6ecff;font-size:1.02rem;max-width:46ch;}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem;}
+.btn{
+  display:inline-block;padding:.68rem 1.3rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.22);text-decoration:none;color:var(--brand-dark);}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.35);
+  box-shadow:var(--shadow-lg);aspect-ratio:16/11;background:#12308a;
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover;}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div{font-size:.85rem;color:#d5deff;}
+.hero-stats strong{display:block;font-size:1.3rem;color:#fff;}
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0;}
+.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+.section-head p{color:var(--ink-2);margin:0;max-width:60ch;}
+.eyebrow{
+  display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.35rem;
+}
+/* featured cards */
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.4rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c7d6f5;}
+.card__media{position:relative;aspect-ratio:16/10;background:#e7eefc;overflow:hidden;}
+.card__media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+.card:hover .card__media img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(22,32,46,.82);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;letter-spacing:.05em;
+}
+.card__body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1;}
+.card__body h3{margin:0;font-size:1.08rem;}
+.card__body p{margin:0;color:var(--ink-2);font-size:.93rem;}
+.card__meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2);}
+.card__actions{display:flex;gap:.4rem;align-items:center;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.28rem .6rem;
+  font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:all .16s ease;display:inline-flex;gap:.3rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:#f2f6ff;}
+.icon-btn.liked{background:var(--accent-soft);border-color:#ffc0cd;color:#d62a4f;}
+.icon-btn.saved{background:#e6f7ee;border-color:#b4e3c8;color:#17845a;}
+.empty-hint{color:var(--ink-2);padding:.6rem 0;font-size:.92rem;}
+/* ranking list */
+.rank-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:start;}
+.rank-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.7rem;}
+.rank-item{
+  display:flex;gap:.9rem;align-items:flex-start;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.85rem 1rem;transition:transform .18s,box-shadow .18s;
+}
+.rank-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.rank-no{
+  flex:0 0 auto;width:2rem;height:2rem;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#6f93f2);color:#fff;font-weight:800;font-size:.9rem;
+}
+.rank-item:nth-child(1) .rank-no{background:linear-gradient(135deg,#e8452f,#ff8a5c);}
+.rank-item:nth-child(2) .rank-no{background:linear-gradient(135deg,#d97b1f,#f6b849);}
+.rank-item:nth-child(3) .rank-no{background:linear-gradient(135deg,#1f7a4d,#4fbf87);}
+.rank-item h3{font-size:1rem;margin:0 0 .2rem;}
+.rank-item p{font-size:.88rem;color:var(--ink-2);margin:0;}
+.rank-item .score{margin-left:auto;font-weight:800;color:var(--brand-dark);font-size:.95rem;white-space:nowrap;}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.panel h3{margin-top:0;}
+.panel ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.94rem;}
+.panel li{margin-bottom:.45rem;}
+/* article band */
+.band{background:linear-gradient(180deg,#ffffff,#eef3ff);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.article-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:2rem;align-items:start;}
+.article-grid article p{color:#33455c;}
+.pullquote{
+  border-left:4px solid var(--accent);background:var(--accent-soft);
+  padding:1rem 1.1rem;border-radius:0 12px 12px 0;color:#8c1f3b;font-weight:600;margin:1.2rem 0;
+}
+.aside-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);}
+.aside-card h3{font-size:1.05rem;}
+.fact-list{list-style:none;margin:0;padding:0;font-size:.9rem;color:var(--ink-2);}
+.fact-list li{display:flex;justify-content:space-between;gap:.6rem;padding:.45rem 0;border-bottom:1px dashed var(--line);}
+.fact-list li:last-child{border-bottom:0;}
+.fact-list b{color:var(--ink);}
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:920px;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:box-shadow .18s;
+}
+.faq details[open]{box-shadow:var(--shadow);border-color:#c7d6f5;}
+.faq summary{
+  cursor:pointer;padding:.9rem 1.1rem;font-weight:700;font-size:1rem;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;}
+.faq details[open] summary::after{content:"−";}
+.faq .answer{padding:0 1.1rem 1rem;color:var(--ink-2);font-size:.94rem;}
+/* subscribe */
+.subscribe{
+  background:linear-gradient(135deg,#16245a,#2f5bd8);color:#fff;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.4rem);display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.subscribe h2{margin-bottom:.4rem;}
+.subscribe p{color:#d7e0ff;margin:0;}
+.search-box{display:flex;gap:.5rem;margin-top:.9rem;flex-wrap:wrap;}
+.search-box input{
+  flex:1 1 200px;min-width:0;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  background:rgba(255,255,255,.12);color:#fff;padding:.65rem 1rem;font-size:.95rem;
+}
+.search-box input::placeholder{color:#c9d5ff;}
+.search-box input:focus{outline:2px solid #fff;outline-offset:1px;}
+.search-result{font-size:.9rem;color:#ffe1e8;min-height:1.4em;margin-top:.5rem;}
+/* footer */
+.site-footer{background:#101a2e;color:#b8c5dc;padding:2.4rem 0 1.2rem;font-size:.92rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr .8fr .8fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer a{color:#c9d6ef;}
+.site-footer a:hover{color:#fff;}
+.footer-links{list-style:none;padding:0;margin:0;}
+.footer-links li{margin-bottom:.4rem;}
+.copyright{border-top:1px solid #253353;margin-top:1.6rem;padding-top:1rem;font-size:.83rem;color:#8ea0bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-dark);}
+/* responsive */
+@media (max-width:1024px){
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .rank-grid{grid-template-columns:1fr;}
+  .article-grid{grid-template-columns:1fr;}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{order:-1;aspect-ratio:16/9;}
+  .subscribe{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{flex-basis:100%;display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0;}
+  .nav a{padding:.6rem .8rem;}
+  .card-grid{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .rank-item{flex-wrap:wrap;}
+  .rank-item .score{margin-left:0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="brand">
+      <span class="logo">吃瓜<span>观影站</span></span>
+      <small>NEW PICK &amp; REVIEW</small>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#latest" class="active">最新作品</a></li>
+        <li><a href="#ranking">口碑榜单</a></li>
+        <li><a href="#analysis">热瓜解析</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#subscribe">订阅提醒</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">本周更新 · 2026年12月</span>
+        <h1 id="heroTitle">吃瓜观影站最新作品</h1>
+        <p>每周三、周六更新，我们把近期上线的<strong>吃瓜观影站最新作品</strong>逐部看完，整理成看得懂、挑得准的观影笔记：谁值得先看、哪部适合下饭、哪段剧情值得反复回味，都写在这里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#latest">查看最新作品</a>
+          <a class="btn btn-ghost" href="#ranking">先看口碑榜单</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong>已收录作品</div>
+          <div><strong>36期</strong>持续更新的观影笔记</div>
+          <div><strong>92%</strong>读者追更留存</div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://picsum.photos/seed/gua-movie-hero/900/620" alt="吃瓜观影站最新作品放映厅场景，观众正在屏幕前观看新片" width="900" height="620" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="latest" aria-labelledby="latestTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Latest Works</span>
+          <h2 id="latestTitle">吃瓜观影站最新作品一览</h2>
+          <p>按上线时间排列，点击标签可筛选类型；每部作品都附一句直给的口碑判断，避免看完才发现不合适。</p>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="作品类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="net">网络新片</button>
+        <button class="chip" data-filter="drama">剧集</button>
+        <button class="chip" data-filter="doc">纪录片</button>
+        <button class="chip" data-filter="variety">综艺</button>
+      </div>
+
+      <div class="card-grid" id="cardGrid">
+        <article class="card" data-tag="net">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-01/640/400" alt="吃瓜观影站最新作品《夜行列车》海报，夜色中的站台与黄色灯光" width="640" height="400" loading="lazy">
+            <span class="tag">网络新片</span>
+          </div>
+          <div class="card__body">
+            <h3>《夜行列车》</h3>
+            <p>密闭空间叙事，节奏前半段克制、后半段爆发。适合喜欢推理线索的观众，结尾反转值得一看。</p>
+            <div class="card__meta">
+              <span>12-22 上线 · 112分钟</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="86">👍 <span class="num">86</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="drama">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-02/640/400" alt="吃瓜观影站最新剧集《长街旧梦》剧照，老街拐角处的招牌与午后阳光" width="640" height="400" loading="lazy">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card__body">
+            <h3>《长街旧梦》</h3>
+            <p>以一条老街的二十年变化为轴，人物关系铺得细，家庭线的对手戏最有嚼头，更新节奏稳定。</p>
+            <div class="card__meta">
+              <span>12-20 上线 · 全24集</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="73">👍 <span class="num">73</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="doc">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-03/640/400" alt="吃瓜观影站纪录片《山海食记》画面，山间村落升起炊烟与田埂" width="640" height="400" loading="lazy">
+            <span class="tag">纪录片</span>
+          </div>
+          <div class="card__body">
+            <h3>《山海食记》</h3>
+            <p>把镜头放低，记录山野里的一日三餐。没有旁白煽情，靠画面和收音取胜，适合睡前安静地看。</p>
+            <div class="card__meta">
+              <span>12-18 上线 · 6集</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="64">👍 <span class="num">64</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="net">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-04/640/400" alt="吃瓜观影站新片《回声剧场》场景，空荡的剧院舞台与一束顶光" width="640" height="400" loading="lazy">
+            <span class="tag">网络新片</span>
+          </div>
+          <div class="card__body">
+            <h3>《回声剧场》</h3>
+            <p>结构精巧的无场次时间戏，台词密度高。第二遍看会发现大量伏笔，是本期最耐回味的作品。</p>
+            <div class="card__meta">
+              <span>12-16 上线 · 98分钟</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="91">👍 <span class="num">91</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="variety">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-05/640/400" alt="吃瓜观影站综艺《一起搭个台》录制现场，木制舞台与串灯" width="640" height="400" loading="lazy">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="card__body">
+            <h3>《一起搭个台》</h3>
+            <p>素人与手艺人合作搭台演出，过程比结果好看。剪辑不催泪，笑点自然，适合当作周末放松项。</p>
+            <div class="card__meta">
+              <span>12-14 上线 · 10期</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="58">👍 <span class="num">58</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="drama">
+          <div class="card__media">
+            <img src="https://picsum.photos/seed/gua-06/640/400" alt="吃瓜观影站剧集《第七层夏天》画面，天台风向标与远处城市天际线" width="640" height="400" loading="lazy">
+            <span class="tag">剧集</span>
+          </div>
+          <div class="card__body">
+            <h3>《第七层夏天》</h3>
+            <p>一栋楼里的三段夏天，节奏轻快。适合追更时随手点开，人物成长弧线清楚，配角线也不敷衍。</p>
+            <div class="card__meta">
+              <span>12-12 上线 · 全16集</span>
+              <div class="card__actions">
+                <button class="icon-btn like-btn" data-base="67">👍 <span class="num">67</span></button>
+                <button class="icon-btn save-btn">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>该类型下暂无可展示的吃瓜观影站最新作品，可切换到“全部”查看。</p>
+    </div>
+  </section>
+
+  <section id="ranking" class="band" aria-labelledby="rankingTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Ranking</span>
+          <h2 id="rankingTitle">吃瓜观影站最新作品口碑榜单</h2>
+          <p>综合观影笔记反馈、讨论热度和回看意愿，给出这一期的顺序参考，分数仅作相对比较。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <ol class="rank-list">
+          <li class="rank-item">
+            <span class="rank-no">1</span>
+            <div>
+              <h3>《回声剧场》</h3>
+              <p>结构最扎实的一部，伏笔回收率高，适合边看边做笔记。</p>
+            </div>
+            <span class="score">9.4</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">2</span>
+            <div>
+              <h3>《夜行列车》</h3>
+              <p>悬念感强，结尾反转是本期讨论量最高的段落，值得二刷。</p>
+            </div>
+            <span class="score">9.1</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">3</span>
+            <div>
+              <h3>《长街旧梦》</h3>
+              <p>生活流质感明显，家庭线厚度足，适合愿意慢慢追的观众。</p>
+            </div>
+            <span class="score">8.8</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">4</span>
+            <div>
+              <h3>《山海食记》</h3>
+              <p>画面与收音出色，情绪克制，安静观看体验最佳。</p>
+            </div>
+            <span class="score">8.6</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">5</span>
+            <div>
+              <h3>《第七层夏天》</h3>
+              <p>轻快耐追，适合碎片时间，配角描写意外完整。</p>
+            </div>
+            <span class="score">8.3</span>
+          </li>
+          <li class="rank-item">
+            <span class="rank-no">6</span>
+            <div>
+              <h3>《一起搭个台》</h3>
+              <p>过程胜于结果的综艺，笑点自然，周末解压首选。</p>
+            </div>
+            <span class="score">8.0</span>
+          </li>
+        </ol>
+        <aside class="panel" aria-labelledby="judgeTitle">
+          <h3 id="judgeTitle">这份榜单怎么来的</h3>
+          <ul>
+            <li><strong>内容完成度：</strong>故事是否讲完，主题是否落地，而不是只靠钩子留悬念。</li>
+            <li><strong>节奏与信息量：</strong>同样长度里，有效情节和情绪推进的密度。</li>
+            <li><strong>可讨论度：</strong>结尾、人物动机是否留下值得聊的余地。</li>
+            <li><strong>回看意愿：</strong>是否愿意再看第二遍，或向朋友口头推荐。</li>
+            <li><strong>适配场景：</strong>是否适合通勤、下饭、周末集中观看。这也是我们整理吃瓜观影站最新作品时最看重的一点。</li>
+          </ul>
+          <p style="margin:.9rem 0 0;color:var(--ink-2);font-size:.9rem;">榜单每两周更新一次，新作品上线后先入池观察，再决定是否进入前列。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="analysis" aria-labelledby="analysisTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Deep Dive</span>
+          <h2 id="analysisTitle">本期热瓜解析：为什么这几部值得先看</h2>
+          <p>把讨论最集中的几个点拆开讲，省去你自己反复拉进度条的时间。</p>
+        </div>
+      </div>
+      <div class="article-grid">
+        <article>
+          <h3>反转不是炫技，而是把人写完整</h3>
+          <p>《夜行列车》和《回声剧场》都被冠以“反转片”的标签，但两者的处理完全不同。前者把悬念压在车厢这一封闭空间里，用对话推进怀疑，反转的作用是重新解释人物关系；后者则把时间拆成若干段，观众在第一遍看到的是结果，第二遍才发现每个动作都在指向同一个答案。这种差异，也决定了它们适合不同的观看方式。</p>
+          <h3>生活流与奇观之间，观众正在往中间靠</h3>
+          <p>本期的《长街旧梦》和《第七层夏天》都属于生活流作品，没有强烈的情节钩子，却因为人物写得细而留住了观众。《长街旧梦》用一条街的变迁串起几代人的选择，《第七层夏天》则把三段夏天放在同一栋楼里，靠场景重复建立熟悉感。相比之下，《山海食记》走的是另一种路线：用画面和声音制造沉浸，让叙事退到后面。</p>
+          <div class="pullquote">一句判断：这一批吃瓜观影站最新作品里，真正让人愿意二刷的，都不是靠大场面，而是靠细节的准确。</div>
+          <h3>看完之后可以聊什么</h3>
+          <p>如果和三五好友一起看，建议把讨论重点放在人物动机上。比如《回声剧场》中某段台词前后含义的变化、《夜行列车》里两个人对同一件事的不同记忆，这些细节都能支撑起一次有内容的聊天。我们也鼓励读者在看完后留下自己的观影笔记，下一期榜单会把有代表性的观点整理进去。</p>
+          <h3>选片建议，按场景划分</h3>
+          <p>通勤路上时间碎，可以优先看集数短、单集信息完整的《第七层夏天》；周末想集中看一部，选《回声剧场》，完整性最好；下班后需要放松，《一起搭个台》节奏轻、笑点自然；如果想安安静静待一会儿，《山海食记》会更合适。以上分类也是我们维护吃瓜观影站最新作品清单时的基本逻辑。</p>
+        </article>
+        <aside class="aside-card" aria-labelledby="factTitle">
+          <h3 id="factTitle">本期数据速览</h3>
+          <ul class="fact-list">
+            <li><span>上线新作品</span><b>6 部</b></li>
+            <li><span>平均时长</span><b>约 96 分钟</b></li>
+            <li><span>讨论最热段落</span><b>《夜行列车》结尾</b></li>
+            <li><span>最受欢迎类型</span><b>悬疑 / 生活流</b></li>
+            <li><span>更新频率</span><b>每周三、六</b></li>
+            <li><span>下期预告</span><b>4 部新片入池</b></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">FAQ</span>
+          <h2 id="faqTitle">关于吃瓜观影站最新作品的常见问题</h2>
+          <p>整理读者提问最多的几个问题，点击标题展开查看。</p>
+        </div>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>吃瓜观影站最新作品多久更新一次？</summary>
+          <div class="answer">通常每周三和周六各更新一次，遇到节假日会提前一天在榜单区说明。每次更新会补充新上线作品、调整排名，并同步一篇观影笔记。</div>
+        </details>
+        <details>
+          <summary>榜单分数是怎么计算的？</summary>
+          <div class="answer">分数由内容完成度、节奏与信息量、可讨论度、回看意愿四项组成，按相对权重合成，只在同一期内部比较，不建议跨期直接对比。</div>
+        </details>
+        <details>
+          <summary>筛选没有显示作品怎么办？</summary>
+          <div class="answer">说明该类型在这一期暂时没有新入池的作品。可以点击“全部”查看完整清单，或者使用页面的搜索框输入片名关键词快速定位。</div>
+        </details>
+        <details>
+          <summary>可以在哪里收藏自己感兴趣的作品？</summary>
+          <div class="answer">在每张作品卡右下角点击“收藏”即可切换状态，按钮会变成“已收藏”并保留当前浏览记录，方便回头查看。喜欢数同样支持点击后再取消。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe" aria-labelledby="subscribeTitle">
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <span class="eyebrow" style="color:#ffc9d6;">Subscribe</span>
+          <h2 id="subscribeTitle">订阅新作品提醒，或先搜索一部片名</h2>
+          <p>在下方输入想找的作品名称，我们会即时在页面内为你筛选；也可以留下订阅信息，新片上线时第一时间通知。</p>
+          <div class="search-box">
+            <label for="searchInput" style="position:absolute;left:-9999px;">搜索作品</label>
+            <input id="searchInput" type="search" placeholder="输入片名，例如：回声剧场" autocomplete="off">
+            <button class="btn btn-primary" id="searchBtn" type="button">查找</button>
+          </div>
+          <p class="search-result" id="searchResult" role="status" aria-live="polite"></p>
+        </div>
+        <div>
+          <ul style="list-style:none;padding:0;margin:0;color:#dbe4ff;font-size:.93rem;">
+            <li>· 新片上线即推送，不做无关打扰</li>
+            <li>· 每期榜单一封邮件，附三个选片建议</li>
+            <li>· 可随时回复邮件退订</li>
+          </ul>
+          <button class="btn btn-primary" id="subBtn" type="button" style="margin-top:1rem;">一键订阅提醒</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>吃瓜观影站</h3>
+        <p>专注新片推荐与剧情解析的观影内容品牌。围绕吃瓜观影站最新作品，持续输出榜单、笔记与选片建议，帮你在有限的时间里找到合适的作品。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul class="footer-links">
+          <li><a href="#latest">最新作品</a></li>
+          <li><a href="#ranking">口碑榜单</a></li>
+          <li><a href="#analysis">热瓜解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>常用入口</h3>
+        <ul class="footer-links">
+          <li><a href="#subscribe">订阅提醒</a></li>
+          <li><a href="#latest">作品筛选</a></li>
+          <li><a href="#ranking">榜单说明</a></li>
+          <li><a href="mailto:hello@gua-movie.example">联系编辑部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 吃瓜观影站 · 吃瓜观影站最新作品持续更新中</span>
+      <span>内容仅供观影参考，排名为编辑部主观评估</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyHint.hidden = visible !== 0;
+    });
+  });
+
+  /* 点赞 + 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+    var numEl = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      numEl.textContent = liked ? (base + 1) : base;
+      showToast(liked ? '已点赞这部作品' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏清单' : '已取消收藏');
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var input = document.getElementById('searchInput');
+  var result = document.getElementById('searchResult');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    var kw = (input.value || '').trim();
+    if(!kw){
+      cards.forEach(function(card){ card.style.display = ''; });
+      chips.forEach(function(c){ c.classList.toggle('active', c.getAttribute('data-filter') === 'all'); });
+      emptyHint.hidden = true;
+      result.textContent = '请输入片名关键词，我们会即时筛选。';
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var title = card.querySelector('h3').textContent;
+      var match = title.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    emptyHint.hidden = hit !== 0;
+    result.textContent = hit ? ('找到 ' + hit + ' 部与“' + kw + '”相关的作品。') : ('本期暂未找到“' + kw + '”相关作品，可尝试其他片名。');
+    if(hit){
+      document.getElementById('latest').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 订阅提示 */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    showToast('订阅成功，新片上线将第一时间提醒');
+  });
+
+  /* 导航高亮 */
+  var navLinks = document.querySelectorAll('.nav a');
+  var sections = ['latest','ranking','analysis','faq','subscribe'].map(function(id){ return document.getElementById(id); });
+  function setActive(){
+    var pos = window.scrollY + 120;
+    var current = 'latest';
+    sections.forEach(function(sec){
+      if(sec && sec.offsetTop <= pos) current = sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
